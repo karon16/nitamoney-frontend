@@ -1,0 +1,8 @@
+rules:
+  - id: mvvm-enforcement
+    description: "Ensure no business logic (setState, calculations) exists inside View widgets."
+    check: "Flag business logic inside Build methods."
+
+  - id: feature-isolation
+    description: "Prevent features from importing 'internal' files from other features."
+    check: "Check imports: features/auth should not import from features/tontines/views."
